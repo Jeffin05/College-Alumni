@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Donation Form</title>
+
+    <link rel="stylesheet" href="donation.css">
+</head>
+
+<body>
+
+    <div class="card">
+        <form name="donationForm" action="/backend/donation.php" method="GET">
+
+            <input type="hidden" name="access_key" value="962f7e9f-2f05-4f15-8b41-93ede6860793">
+            <input type="hidden" name="donation_amount" id="donationAmountField" value="100">
+            <input type="hidden" name="payment_method" id="paymentMethod">
+
+            <h2>🎓 Donate Now</h2>
+
+            <input type="text" name="First_name" placeholder="First Name" required,maxlength="40">
+            <input type="text" name="Last_name" placeholder="Last Name" required,maxlength="40">
+            <input type="email" name="Email" placeholder="Email" required,maxlength="50">
+
+            <h4>Select Amount</h4>
+            <div class="amount-buttons">
+                <button type="button" data-val="100">₹100</button>
+                <button type="button" data-val="500">₹500</button>
+                <button type="button" data-val="1000">₹1000</button>
+            </div>
+
+            <input type="number" id="customAmount" placeholder="Custom Amount">
+
+            <h4>Payment Method</h4>
+            <div class="payment-options">
+                <label><input type="radio" name="pay" value="UPI" checked> UPI</label>
+                <label><input type="radio" name="pay" value="Card"> Credit/Debit Card</label>
+                <label><input type="radio" name="pay" value="NetBanking"> Net Banking</label>
+                <label><input type="radio" name="pay" value="Wallet"> Wallet (Paytm/PhonePe)</label>
+            </div>
+
+            <button class="submit">Donate ₹<span id="preview">100</span></button>
+
+            <p id="message"></p>
+
+        </form>
+    </div>
+
+    <script src="donation.js"></script>
+
+</body>
+
+</html>

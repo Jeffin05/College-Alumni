@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SFIT | Portal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+  
+    <nav class="navbar">
+        <div class="logo-img"><img src="logo.png" alt="SFIT Logo"></div>
+        <nav class="portfolio-nav">
+            <a href="../scroll/home.html" class="active">Home</a>
+            <div class="dropdown">
+                <a href="#">About</a>
+                <div class="dropdown-content">
+                    <a href="../Mission/mission.html">Mission & Objectives</a>
+                    <a href="../manage/mc.html">Management Committee</a>                  
+                </div>
+                
+            </div>
+
+           
+    <div class="dropdown">
+        <a href="#">Achivements</a>
+        <div class="dropdown-content">
+            <a href="../mini/mini.html">Projects</a>
+            <!--<a href="#">Courses</a>
+            <a href="#">Faculty</a> -->
+        </div>
+    </div>
+
+
+            <a href="../events/event.html">Events</a>
+            <a href="../codex/sfit_clubs.html">College Committees</a>
+            <a href="../Try/Login.html">Queries</a>
+            <a href="../donation/donation.html">Support Us</a>
+            <a href="../login/login.html">login</a>
+        </nav>
+    </nav>
+
+    
+    <section class="intro">
+
+        <div class="portfolio-header">
+            
+            
+        </div>
+
+        <div class="home-wrapper">
+            <div class="home-img">
+                <img src="p1.png" alt="SFIT Campus">
+            </div>
+            <div class="home-content">
+                <h1>Shaping <span>Engineers</span></h1>
+                <h3 class="typing-text">We are <span></span></h3>
+                <p>A legacy of excellence in technical education — nurturing innovation, integrity, and purpose since 1998.</p>
+                <div class="social-icons">
+                    <a href="https://www.linkedin.com/school/sfit/posts/?feedView=all" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://www.facebook.com/st.fit/"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://www.youtube.com/@sfit_engg_official3097"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="https://www.instagram.com/sfit_engg_official/"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+                <a href="https://www.sfit.ac.in/" class="btn">Explore Now</a>
+            </div>
+        </div>
+
+    </section>
+
+    
+    <section class="sticky">
+        <div class="sticky-header">
+            <h1>Three pillars with one purpose</h1>
+        </div>
+
+        <div class="card-container">
+            <div class="card" id="card-1">
+                <div class="card-front">
+                    <img src="part_1.png" alt="Innovation">
+                </div>
+                <div class="card-back">
+                    <span>( 01 )</span>
+                    <p>Faculty</p>
+                </div>
+            </div>
+
+            <div class="card" id="card-2">
+                <div class="card-front">
+                    <img src="part_2.png" alt="Excellence">
+                </div>
+                <div class="card-back">
+                    <span>( 02 )</span>
+                    <p>Alumni Student</p>
+                </div>
+            </div>
+
+            <div class="card" id="card-3">
+                <div class="card-front">
+                    <img src="part_3.png" alt="Integrity">
+                </div>
+                <div class="card-back">
+                    <span>( 03 )</span>
+                    <p> Current Students</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="outro">
+        <h1>The benfits of studying at SFIT continue long after you graduate and the success story begins with you. Meet fellow alumni and learn about the opportunities they've made the most of.</h1>
+        <br>
+        <h1>Looking to build skills
+The rekindle organized by SFITAA is a good way to interact with the alumni.<br> In all it’s a good way to explore and polish your skills.</h1>
+    </section>
+
+    <!-- ── Infinity Ticker ─────────────────────────────────── -->
+    <section class="ticker-section-wrap">
+
+      <style>
+        .ticker-section-wrap {
+          width: 100%;
+          background-color: #000;
+          padding: 4rem 0;
+          overflow: hidden;
+        }
+
+        .ticker-section-wrap .ticker-label {
+          text-align: center;
+          font-family: 'Poppins', sans-serif;
+          font-size: 1.2rem;
+          letter-spacing: 0.3em;
+          text-transform: uppercase;
+          color: rgba(255,255,255,0.35);
+          margin-bottom: 2.5rem;
+        }
+
+        .ticker-wrap {
+          position: relative;
+          width: 100%;
+          overflow: hidden;
+        }
+
+        .ticker-wrap:hover .ticker-track { animation-play-state: paused; }
+
+        .ticker-wrap::before,
+        .ticker-wrap::after {
+          content: '';
+          position: absolute;
+          top: 0; bottom: 0;
+          width: 120px;
+          z-index: 2;
+          pointer-events: none;
+        }
+        .ticker-wrap::before { left:  0; background: linear-gradient(to right, #000, transparent); }
+        .ticker-wrap::after  { right: 0; background: linear-gradient(to left,  #000, transparent); }
+
+        .ticker-track {
+          display: flex;
+          gap: 18px;
+          width: max-content;
+          animation: ticker-scroll 28s linear infinite;
+        }
+
+        .ticker-wrap.reverse .ticker-track { animation-direction: reverse; }
+
+        @keyframes ticker-scroll {
+          from { transform: translateX(0); }
+          to   { transform: translateX(calc(-1 * (220px + 18px) * 8)); }
+        }
+
+        /* ── Image card (Option 2) ── */
+        .ticker-card {
+          flex-shrink: 0;
+          width: 220px;
+          height: 150px;
+          border-radius: 8px;
+          overflow: hidden;
+          position: relative;
+          cursor: default;
+          background-size: cover;
+          background-position: center;
+          background-repeat: no-repeat;
+          background-color: #1a1a1a;
+          transition: transform .25s, box-shadow .25s;
+          padding: 14px 16px;
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+        }
+
+        /* dark overlay so text is always readable */
+        .ticker-card::after {
+          content: '';
+          position: absolute;
+          inset: 0;
+          background: linear-gradient(to top, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.25) 50%, rgba(0,0,0,0.1) 100%);
+          z-index: 0;
+          transition: background .35s;
+        }
+
+        .ticker-card:hover {
+          transform: translateY(-4px);
+          box-shadow: 0 8px 30px rgba(218,165,32,0.35);
+        }
+
+        .ticker-card:hover::after {
+          background: linear-gradient(to top, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.4) 60%, rgba(0,0,0,0.15) 100%);
+        }
+
+        .tc-num, .tc-title, .tc-tag {
+          position: relative;
+          z-index: 1;
+        }
+
+        .tc-num {
+          font-size: 10px;
+          color: rgba(255,255,255,0.6);
+          letter-spacing: .12em;
+          font-family: 'Poppins', monospace;
+          text-shadow: 0 1px 3px rgba(0,0,0,0.8);
+        }
+
+        .tc-title {
+          font-family: 'Poppins', sans-serif;
+          font-size: 1.5rem;
+          font-weight: 700;
+          color: #fff;
+          line-height: 1.2;
+          text-shadow: 0 1px 4px rgba(0,0,0,0.9);
+        }
+
+        .tc-tag {
+          font-size: 9px;
+          letter-spacing: .1em;
+          text-transform: uppercase;
+          padding: 3px 9px;
+          background: rgba(0,0,0,0.5);
+          color: goldenrod;
+          border-radius: 2px;
+          display: inline-block;
+          font-family: 'Poppins', monospace;
+          border: 1px solid rgba(218,165,32,0.4);
+          align-self: flex-start;
+        }
+
+        .tc-dot {
+          display: inline-block;
+          width: 5px; height: 5px;
+          border-radius: 50%;
+          background: #ce2017;
+          margin-right: 5px;
+          vertical-align: middle;
+          position: relative;
+          top: -1px;
+        }
+
+        .ticker-row-gap { height: 20px; }
+      </style>
+
+      <p class="ticker-label">Our Community</p>
+
+      <!-- Row 1 — forward (campus images) -->
+      <div class="ticker-wrap">
+        <div class="ticker-track">
+          <div class="ticker-card" style="background-image:url('part_1.png')"><span class="tc-num">01</span><span class="tc-title">Faculty</span><span class="tc-tag"><span class="tc-dot"></span>mentors</span></div>
+          <div class="ticker-card" style="background-image:url('part_2.png')"><span class="tc-num">02</span><span class="tc-title">Alumni</span><span class="tc-tag"><span class="tc-dot"></span>graduates</span></div>
+          <div class="ticker-card" style="background-image:url('part_3.png')"><span class="tc-num">03</span><span class="tc-title">Students</span><span class="tc-tag"><span class="tc-dot"></span>future makers</span></div>
+          <div class="ticker-card" style="background-image:url('p1.png')"><span class="tc-num">04</span><span class="tc-title">Campus</span><span class="tc-tag"><span class="tc-dot"></span>since 1998</span></div>
+          <div class="ticker-card" style="background-image:url('part_1.png')"><span class="tc-num">05</span><span class="tc-title">Innovation</span><span class="tc-tag"><span class="tc-dot"></span>research</span></div>
+          <div class="ticker-card" style="background-image:url('part_2.png')"><span class="tc-num">06</span><span class="tc-title">Excellence</span><span class="tc-tag"><span class="tc-dot"></span>academics</span></div>
+          <div class="ticker-card" style="background-image:url('part_3.png')"><span class="tc-num">07</span><span class="tc-title">Integrity</span><span class="tc-tag"><span class="tc-dot"></span>values</span></div>
+          <div class="ticker-card" style="background-image:url('p1.png')"><span class="tc-num">08</span><span class="tc-title">Legacy</span><span class="tc-tag"><span class="tc-dot"></span>SFIT</span></div>
+          <!-- duplicate set for seamless loop -->
+          <div class="ticker-card" style="background-image:url('part_1.png')"><span class="tc-num">01</span><span class="tc-title">Faculty</span><span class="tc-tag"><span class="tc-dot"></span>mentors</span></div>
+          <div class="ticker-card" style="background-image:url('part_2.png')"><span class="tc-num">02</span><span class="tc-title">Alumni</span><span class="tc-tag"><span class="tc-dot"></span>graduates</span></div>
+          <div class="ticker-card" style="background-image:url('part_3.png')"><span class="tc-num">03</span><span class="tc-title">Students</span><span class="tc-tag"><span class="tc-dot"></span>future makers</span></div>
+          <div class="ticker-card" style="background-image:url('p1.png')"><span class="tc-num">04</span><span class="tc-title">Campus</span><span class="tc-tag"><span class="tc-dot"></span>since 1998</span></div>
+          <div class="ticker-card" style="background-image:url('part_1.png')"><span class="tc-num">05</span><span class="tc-title">Innovation</span><span class="tc-tag"><span class="tc-dot"></span>research</span></div>
+          <div class="ticker-card" style="background-image:url('part_2.png')"><span class="tc-num">06</span><span class="tc-title">Excellence</span><span class="tc-tag"><span class="tc-dot"></span>academics</span></div>
+          <div class="ticker-card" style="background-image:url('part_3.png')"><span class="tc-num">07</span><span class="tc-title">Integrity</span><span class="tc-tag"><span class="tc-dot"></span>values</span></div>
+          <div class="ticker-card" style="background-image:url('p1.png')"><span class="tc-num">08</span><span class="tc-title">Legacy</span><span class="tc-tag"><span class="tc-dot"></span>SFIT</span></div>
+        </div>
+      </div>
+
+      <div class="ticker-row-gap"></div>
+
+      <!-- Row 2 — reverse -->
+      <div class="ticker-wrap reverse">
+        <div class="ticker-track">
+          <div class="ticker-card" style="background-image:url('p1.png')"><span class="tc-num">A1</span><span class="tc-title">Engineering</span><span class="tc-tag"><span class="tc-dot"></span>technology</span></div>
+          <div class="ticker-card" style="background-image:url('part_3.png')"><span class="tc-num">A2</span><span class="tc-title">Projects</span><span class="tc-tag"><span class="tc-dot"></span>mini & major</span></div>
+          <div class="ticker-card" style="background-image:url('part_2.png')"><span class="tc-num">A3</span><span class="tc-title">Events</span><span class="tc-tag"><span class="tc-dot"></span>fests & talks</span></div>
+          <div class="ticker-card" style="background-image:url('part_1.png')"><span class="tc-num">A4</span><span class="tc-title">Committees</span><span class="tc-tag"><span class="tc-dot"></span>clubs</span></div>
+          <div class="ticker-card" style="background-image:url('p1.png')"><span class="tc-num">A5</span><span class="tc-title">Rekindle</span><span class="tc-tag"><span class="tc-dot"></span>alumni meet</span></div>
+          <div class="ticker-card" style="background-image:url('part_3.png')"><span class="tc-num">A6</span><span class="tc-title">Placement</span><span class="tc-tag"><span class="tc-dot"></span>careers</span></div>
+          
+          <!-- duplicate set -->
+          <div class="ticker-card" style="background-image:url('p1.png')"><span class="tc-num">A1</span><span class="tc-title">Engineering</span><span class="tc-tag"><span class="tc-dot"></span>technology</span></div>
+          <div class="ticker-card" style="background-image:url('part_3.png')"><span class="tc-num">A2</span><span class="tc-title">Projects</span><span class="tc-tag"><span class="tc-dot"></span>mini & major</span></div>
+          <div class="ticker-card" style="background-image:url('part_2.png')"><span class="tc-num">A3</span><span class="tc-title">Events</span><span class="tc-tag"><span class="tc-dot"></span>fests & talks</span></div>
+          <div class="ticker-card" style="background-image:url('part_1.png')"><span class="tc-num">A4</span><span class="tc-title">Committees</span><span class="tc-tag"><span class="tc-dot"></span>clubs</span></div>
+          <div class="ticker-card" style="background-image:url('p1.png')"><span class="tc-num">A5</span><span class="tc-title">Rekindle</span><span class="tc-tag"><span class="tc-dot"></span>alumni meet</span></div>
+          <div class="ticker-card" style="background-image:url('part_3.png')"><span class="tc-num">A6</span><span class="tc-title">Placement</span><span class="tc-tag"><span class="tc-dot"></span>careers</span></div>
+          <div class="ticker-card" style="background-image:url('part_2.png')"><span class="tc-num">A7</span><span class="tc-title">Research</span><span class="tc-tag"><span class="tc-dot"></span>labs</span></div>
+          <div class="ticker-card" style="background-image:url('part_1.png')"><span class="tc-num">A8</span><span class="tc-title">Community</span><span class="tc-tag"><span class="tc-dot"></span>SFITAA</span></div>
+        </div>
+      </div>
+
+    </section>
+    <!-- ── /Infinity Ticker ─────────────────────────────────── -->
+
+    <footer>
+        <div class="foot">
+            <div class="foot1">
+                <a href="#">Contact</a>
+                <a href="#">Portal</a>
+                <div class="map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3766.8900907048887!2d72.85326897443309!3d19.24362124669049!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b13affffffff%3A0xfd071f1d3a7844ef!2sSt.%20Francis%20Institute%20of%20Technology!5e0!3m2!1sen!2sin!4v1773474560935!5m2!1sen!2sin"
+                        width="500" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                    <div class="loc">
+                        <h1>Our Location</h1>
+                        <p>St. Francis Institute of Technology, Mount Poinsur, S.V.P. Road, Borivali (W), Mumbai – 400 103, Maharashtra, India.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="foot2">
+                <p>© 2026 St. Francis Institute of Technology | Alumni Association</p>
+            </div>
+        </div>
+    </footer>
+
+   
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis/bundled/lenis.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

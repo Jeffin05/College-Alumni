@@ -1,0 +1,82 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #e9cb8d, #fba80f);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.card {
+    background: white;
+    margin-top: 10%;
+    padding: 30px;
+    border-radius: 20px;
+    width: 750px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+.amount-buttons {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.amount-buttons button {
+    flex: 1;
+    padding: 8px;
+    border: none;
+    border-radius: 20px;
+    background: #eee;
+    cursor: pointer;
+}
+
+.amount-buttons button.active {
+    background: #eed387;
+    color: white;
+}
+
+.payment-options {
+    margin: 10px 0;
+}
+
+.payment-options label {
+    display: block;
+    margin: 5px 0;
+    cursor: pointer;
+}
+
+button.submit {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 20px;
+    background: #28a745;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button.submit:hover {
+    background: #218838;
+}
+
+#message {
+    text-align: center;
+    margin-top: 10px;
+}
